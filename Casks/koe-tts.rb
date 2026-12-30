@@ -2,7 +2,7 @@ cask "koe-tts" do
   arch arm: "arm64"
 
   version "0.1.0"
-  sha256 "5cb9b0441e5f1cbab93c5d121cefd48ca3b8a9c25391e102d8e1fca6b4b86bb8"
+  sha256 "2e03cc911e7d21457d05739adb530b18d03c5c4da13edcddf11ce539f184cc5d"
 
   url "https://github.com/shunya1810/koe-tts/releases/download/v#{version}/Koe-TTS-#{arch}.dmg"
   name "Koe TTS"
