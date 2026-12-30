@@ -6,14 +6,13 @@ Homebrew tap for [`koe-asr`](https://github.com/shunya1810/koe-asr) and [`koe-tt
 
 ```sh
 brew tap shunya1810/koe
+brew trust shunya1810/koe   # required on Homebrew 7+ for third-party taps
 
 # CLI tools (built from source with Apple Silicon Metal + ANE patches)
-brew install koe-asr
-brew install koe-tts
+brew install shunya1810/koe/koe-asr shunya1810/koe/koe-tts
 
 # Native macOS menu bar apps (.app from GitHub Releases DMG)
-brew install --cask koe-asr
-brew install --cask koe-tts
+brew install --cask shunya1810/koe/koe-asr shunya1810/koe/koe-tts
 ```
 
 ## Unsigned Cask App First-Run Note
