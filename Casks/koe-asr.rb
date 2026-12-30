@@ -2,7 +2,7 @@ cask "koe-asr" do
   arch arm: "arm64"
 
   version "0.1.0"
-  sha256 "d23590dd0000047749d1e1d58ef40a7178739529e337a1309dc80a590879b8d2"
+  sha256 "ef01dd04fb86180035d0a5151691728916685e3b927de2157612080d31bb19fb"
 
   url "https://github.com/shunya1810/koe-asr/releases/download/v#{version}/Koe-ASR-#{arch}.dmg"
   name "Koe ASR"
